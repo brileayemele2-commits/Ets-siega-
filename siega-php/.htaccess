@@ -1,0 +1,2 @@
+ErrorDocument 404 /siega-php/404.php
+Options -Indexes
